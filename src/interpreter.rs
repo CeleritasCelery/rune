@@ -750,7 +750,7 @@ fn parse_closure_env(obj: Object<'_>) -> AnyResult<Vec<&Cons>> {
         }
     }
     // The highest priority bindings are at the start of the closure list, but
-    // the end of the enviroment vector
+    // the end of the environment vector
     env.reverse();
     Ok(env)
 }
